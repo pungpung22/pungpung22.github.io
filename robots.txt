@@ -4,3 +4,5 @@ Allow: /
 User-agent: Google-adstxt
 Allow: /app-ads.txt
 Allow: /policy/market-companion/app-ads.txt
+
+Sitemap: https://pungpung22.github.io/sitemap.xml
